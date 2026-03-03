@@ -1,0 +1,288 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(to right, #8AD5E4, #F8FCFF); /* Light neutral background */
+    color: #C9BEFF;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+body.user-page .container {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    text-align: center;
+}
+
+body.user-page h2 {
+    font-size: 28px;
+    color: #4A4A4A;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 28px;
+    color: #5d4f25;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 14px;
+    background: #f0f1f6;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 16px;
+    color: #C9BEFF;
+    margin-bottom: 15px;
+    transition: border-color 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    background: white;
+    border-color: #6A5ACD; /* Soft violet color */
+}
+
+button {
+    width: 100%;
+    background-color: #6A5ACD; /* Soft violet color */
+    color: white;
+    border: none;
+    padding: 14px;
+    text-align: center;
+    font-size: 16px;
+    margin: 10px 0;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+    background-color: #5941a9; /* Darker shade of violet on hover */
+}
+
+button:active {
+    background-color: #503a8c; /* Even darker when clicked */
+}
+
+p {
+    font-size: 14px;
+    color: #777;
+    margin-top: 15px;
+    text-align: center;
+}
+
+p a {
+    color: #6A5ACD;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+p a:hover {
+    color: #503a8c; /* Darker violet on hover */
+    text-decoration: underline;
+}
+
+.error-message {
+    padding: 12px;
+    background: #f8d7da;
+    border-radius: 6px;
+    font-size: 16px;
+    color: red;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.mood-history {
+    margin-top: 40px;
+}
+
+.mood-history table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.mood-history th,
+.mood-history td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.mood-history th {
+    background-color: #f7f7f7;
+    color: #333;
+    font-size: 16px;
+}
+
+.mood-history td {
+    color: #555;
+}
+
+.mood-history tr:hover {
+    background-color: #f9f9f9;
+}
+
+/* Retain the original design for the login and registration page */
+.form-box {
+    width: 100%;
+    max-width: 450px;
+    padding: 30px;
+    background: #A3C8F0; /* Retain original purple background */
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    display: none;
+    transition: transform 0.3s ease-in-out;
+}
+
+.form-box.active {
+    display: block;
+    transform: translateY(0);
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    background: #eee;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 20px;
+    transition: background-color 0.3s ease;
+}
+
+input:focus,
+select:focus {
+    background: #ffffff;
+    border-color: #6f5fd4; /* Soft purple on focus */
+}
+
+button {
+    width: 100%;
+    background: linear-gradient(135deg, #6A5ACD, #8362ce); /* Smooth gradient from purple to dark purple */
+    color: #E4CD8A;
+    border: none;
+    padding: 12px 24px;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+    border-radius: 50px; /* Rounded button */
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+    display: inline-block; /* Makes the button inline but block-like */
+    letter-spacing: 1px;
+    margin: 10px 0; /* Space between buttons */
+}
+
+button:hover {
+    background: linear-gradient(135deg, #5941a9, #3f2d52); /* Darker gradient on hover */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+button:active {
+    background: linear-gradient(135deg, #4b3879, #5941a9); /* Even darker when clicked */
+    box-shadow: 0 3px 7px rgba(0, 0, 0, 0.2);
+}
+
+button:focus {
+    outline: none; /* Remove the default outline */
+    box-shadow: 0 0 5px rgba(106, 90, 205, 0.7); /* Focused button glow */
+}
+
+/* Custom Checkboxes for Emotions */
+.emotions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Space between checkboxes */
+}
+
+/* Hide the default checkboxes */
+input[type="checkbox"] {
+    display: none;
+}
+
+/* Style the custom checkbox container */
+label {
+    position: relative;
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 600;
+    color: #4A4A4A;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+/* Style the custom checkbox */
+label::before {
+    content: '';
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #e0e0e0; /* Light gray background */
+    border: 2px solid #ccc; /* Light border */
+    margin-right: 10px; /* Space between the checkbox and label */
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Change checkbox color on checked */
+input[type="checkbox"]:checked + label::before {
+    background: linear-gradient(135deg, #6A5ACD, #3b2d6f); /* Vibrant gradient */
+    border-color: #6A5ACD; /* Border matches the gradient */
+}
+
+/* Change the label text color when checkbox is checked */
+input[type="checkbox"]:checked + label {
+    color: #6A5ACD;
+}
+
+/* Optional: Add hover effect to label */
+label:hover::before {
+    background: #f4f4f4; /* Subtle hover effect */
+}
+
+input[type="checkbox"]:checked + label:hover::before {
+    background: #f4f4f4; /* Slight change when hover on checked */
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 768px) {
+    .container {
+        padding: 15px;
+    }
+
+    .form-box {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+}
